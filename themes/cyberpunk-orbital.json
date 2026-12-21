@@ -1,0 +1,57 @@
+{
+  "id": "cyberpunk-orbital",
+  "label": "Cyberpunk Orbital",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0d0a12",
+    "foreground": "#ede8f2",
+    "primary": "#f04d6c",
+    "primaryForeground": "#0b070e",
+    "codeForeground": "#74d9eb",
+    "sidebar": "#110d18",
+    "card": "#171120",
+    "homeGlow": "#f04d6c26",
+    "border": "#32243f88",
+    "cardBorder": "#482e4799",
+    "link": "#6ed4e6",
+    "success": "#57d6a5",
+    "warning": "#f5b867",
+    "error": "#ff6b7a",
+    "sidebarStrong": "#140f1c",
+    "cardStrong": "#1d1528",
+    "borderStrong": "#4b355ecc",
+    "cardBorderStrong": "#6f4668cc"
+  },
+  "syntax": {
+    "comment": "#8f7fa0",
+    "punctuation": "#a79cb8",
+    "property": "#74d9eb",
+    "deleted": "#ff6b7a",
+    "inserted": "#57d6a5",
+    "tag": "#f46b84",
+    "constant": "#f5b867",
+    "number": "#f7a66a",
+    "string": "#7be0b5",
+    "attrName": "#6ed4e6",
+    "builtin": "#9ecbff",
+    "operator": "#f0718e",
+    "variable": "#ede8f2",
+    "attrValue": "#7be0b5",
+    "keyword": "#f46b84",
+    "function": "#6ed4e6",
+    "className": "#f5c27b",
+    "regex": "#c8a4f7"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/cyberpunk-orbital.webp",
+      "rendering": "auto",
+      "opacity": 0.9
+    },
+    "chat": {
+      "src": "assets/cyberpunk-orbital.webp",
+      "rendering": "auto",
+      "opacity": 0.3
+    }
+  }
+}

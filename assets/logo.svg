@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgPlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141122"/>
+      <stop offset="55%" stop-color="#1f2a52"/>
+      <stop offset="100%" stop-color="#2c4a82"/>
+    </linearGradient>
+    <linearGradient id="neonArc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f04d6c"/>
+      <stop offset="50%" stop-color="#c471ed"/>
+      <stop offset="100%" stop-color="#6ed4e6"/>
+    </linearGradient>
+    <linearGradient id="skyStreak" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#a8d8ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f48fb1" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square badge with ~10% outer margin (26px) -->
+  <rect x="26" y="26" width="204" height="204" rx="48" fill="url(#bgPlate)" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2.5"/>
+  <!-- Outer orbital prism ring -->
+  <circle cx="128" cy="128" r="62" fill="none" stroke="url(#neonArc)" stroke-width="11" stroke-linecap="round" stroke-dasharray="285 105" transform="rotate(-35 128 128)"/>
+  <!-- Inner light-mode celestial crescent -->
+  <path d="M 152 88 A 42 42 0 1 1 92 150 A 34 34 0 1 0 152 88 Z" fill="#eaf2ff" opacity="0.92"/>
+  <!-- Diagonal meteor streak -->
+  <path d="M 68 82 L 166 154" stroke="url(#skyStreak)" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Crisp star sparkles -->
+  <circle cx="171" cy="84" r="5" fill="#74d9eb"/>
+  <circle cx="88" cy="170" r="4" fill="#f04d6c"/>
+  <circle cx="166" cy="154" r="4.5" fill="#ffffff"/>
+</svg>
