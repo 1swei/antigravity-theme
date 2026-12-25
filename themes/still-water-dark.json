@@ -1,0 +1,62 @@
+{
+  "id": "still-water-dark",
+  "label": "Still Water",
+  "mode": "dark",
+  "seeds": {
+    "background": "#171a1c",
+    "foreground": "#d4d5d6",
+    "primary": "#96b4cc",
+    "primaryForeground": "#111518",
+    "codeForeground": "#a6c1d4",
+    "sidebar": "#1c2023",
+    "card": "#21262a",
+    "homeGlow": "#9da0a524",
+    "border": "#3c454bb3",
+    "cardBorder": "#4b555db8",
+    "link": "#8fb3d4",
+    "success": "#7ab8a0",
+    "warning": "#d4b472",
+    "error": "#db8288",
+    "sidebarStrong": "#23282c",
+    "cardStrong": "#293036",
+    "borderStrong": "#626c75d6",
+    "cardBorderStrong": "#6e7982db"
+  },
+  "syntax": {
+    "comment": "#848f99",
+    "punctuation": "#9da0a5",
+    "property": "#9ebcc9",
+    "deleted": "#db8288",
+    "inserted": "#7ab8a0",
+    "tag": "#d49480",
+    "constant": "#d4b472",
+    "number": "#d9aa73",
+    "string": "#8ec2a2",
+    "attrName": "#8fb3d4",
+    "builtin": "#a3b3dc",
+    "operator": "#cf9582",
+    "variable": "#d4d5d6",
+    "attrValue": "#8ec2a2",
+    "keyword": "#c993a8",
+    "function": "#8eb8db",
+    "className": "#d6c18b",
+    "regex": "#b8a2cf"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/still-water-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/still-water-dark-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.56
+    },
+    "chatColumn": {
+      "src": "assets/still-water-dark-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

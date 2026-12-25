@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <filter id="cGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.6"/>
+    </filter>
+    <linearGradient id="glintC" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#74d9eb" stop-opacity="0"/>
+      <stop offset="62%" stop-color="#74d9eb" stop-opacity="0.56"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.90"/>
+    </linearGradient>
+    <linearGradient id="glintR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f04d6c" stop-opacity="0"/>
+      <stop offset="62%" stop-color="#f04d6c" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#ffd6df" stop-opacity="0.88"/>
+    </linearGradient>
+    <style>
+      .p-up { animation: colUp linear infinite; }
+      .p-dn { animation: colDown linear infinite; }
+      .tw { animation: colTwinkle ease-in-out infinite; }
+      .gl { animation: colGlint cubic-bezier(0.22, 0.65, 0.32, 1) infinite; opacity: 0; }
+      @keyframes colUp {
+        0% { transform: translate(0px, 58px); opacity: 0; }
+        16% { opacity: 0.68; }
+        80% { opacity: 0.52; }
+        100% { transform: translate(28px, -92px); opacity: 0; }
+      }
+      @keyframes colDown {
+        0% { transform: translate(-20px, -78px); opacity: 0; }
+        16% { opacity: 0.64; }
+        80% { opacity: 0.46; }
+        100% { transform: translate(22px, 82px); opacity: 0; }
+      }
+      @keyframes colTwinkle {
+        0%, 100% { opacity: 0.22; }
+        50% { opacity: 0.78; }
+      }
+      @keyframes colGlint {
+        0% { transform: translateX(-90px); opacity: 0; }
+        4% { opacity: 0.78; }
+        15% { transform: translateX(280px); opacity: 0; }
+        100% { transform: translateX(280px); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .p-up, .p-dn, .tw, .gl { animation: none !important; }
+        .p-up, .p-dn { opacity: 0.38; }
+        .tw { opacity: 0.48; }
+        .gl { opacity: 0; }
+      }
+    </style>
+  </defs>
+  <g><circle cx="96" cy="86" r="2.0" fill="#74d9eb" class="tw" style="animation-duration:5.8s;animation-delay:-1.1s"/><circle cx="224" cy="58" r="1.7" fill="#ede8f2" class="tw" style="animation-duration:7.0s;animation-delay:-2.8s"/><circle cx="782" cy="68" r="2.2" fill="#f04d6c" class="tw" style="animation-duration:5.4s;animation-delay:-0.5s"/><path d="M782.0 60.1L783.1 66.9L789.9 68.0L783.1 69.1L782.0 75.9L780.9 69.1L774.1 68.0L780.9 66.9Z" fill="#f04d6c" class="tw" style="animation-duration:5.4s;animation-delay:-0.5s"/><circle cx="904" cy="118" r="1.9" fill="#74d9eb" class="tw" style="animation-duration:6.5s;animation-delay:-3.3s"/><circle cx="114" cy="340" r="1.8" fill="#ede8f2" class="tw" style="animation-duration:7.6s;animation-delay:-1.9s"/><circle cx="888" cy="386" r="2.0" fill="#f5b867" class="tw" style="animation-duration:6.8s;animation-delay:-4.1s"/><circle cx="128" cy="792" r="1.9" fill="#f04d6c" class="tw" style="animation-duration:6.2s;animation-delay:-2.2s"/><circle cx="874" cy="830" r="2.0" fill="#74d9eb" class="tw" style="animation-duration:7.1s;animation-delay:-0.7s"/></g>
+  <g transform="translate(80 128) rotate(-18)">
+    <g class="gl" style="animation-duration:16s;animation-delay:-2.1s">
+      <line x1="0" y1="0" x2="140" y2="0" stroke="url(#glintC)" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="140" cy="0" r="2.4" fill="#ffffff" opacity="0.90"/>
+    </g>
+  </g>
+  <g transform="translate(650 86) rotate(-20)">
+    <g class="gl" style="animation-duration:22s;animation-delay:-11.5s">
+      <line x1="0" y1="0" x2="122" y2="0" stroke="url(#glintR)" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="122" cy="0" r="2.2" fill="#ffd6df" opacity="0.88"/>
+    </g>
+  </g>
+  <g><g class="p-up" style="animation-duration:16.2s;animation-delay:-2.7s"><circle cx="152.9" cy="539.6" r="7.2" fill="#f04d6c" opacity="0.28" filter="url(#cGlow)"/><circle cx="152.9" cy="539.6" r="3.0" fill="#f04d6c"/><circle cx="152.9" cy="539.6" r="1.3" fill="#ffffff" opacity="0.86"/></g><circle cx="131.4" cy="672.9" r="2.21" fill="#74d9eb" class="p-dn" style="animation-duration:22.8s;animation-delay:-11.6s"/><circle cx="42.2" cy="607.2" r="2.22" fill="#f5b867" class="p-up" style="animation-duration:15.9s;animation-delay:-11.7s"/><g class="p-up" style="animation-duration:25.5s;animation-delay:-1.9s"><circle cx="75.2" cy="135.3" r="6.6" fill="#ff8fa3" opacity="0.28" filter="url(#cGlow)"/><circle cx="75.2" cy="135.3" r="2.8" fill="#ff8fa3"/><circle cx="75.2" cy="135.3" r="1.2" fill="#ffffff" opacity="0.86"/></g><g class="p-dn" style="animation-duration:24.6s;animation-delay:-18.4s"><circle cx="115.6" cy="556.7" r="6.6" fill="#9ee8f5" opacity="0.28" filter="url(#cGlow)"/><circle cx="115.6" cy="556.7" r="2.8" fill="#9ee8f5"/><circle cx="115.6" cy="556.7" r="1.2" fill="#ffffff" opacity="0.86"/></g><g class="p-dn" style="animation-duration:18.6s;animation-delay:-16.2s"><circle cx="75.7" cy="829.3" r="8.0" fill="#ede8f2" opacity="0.28" filter="url(#cGlow)"/><circle cx="75.7" cy="829.3" r="3.3" fill="#ede8f2"/><circle cx="75.7" cy="829.3" r="1.4" fill="#ffffff" opacity="0.86"/></g><circle cx="170.9" cy="653.8" r="2.31" fill="#f04d6c" class="p-up" style="animation-duration:24.6s;animation-delay:-5.8s"/><g class="p-dn" style="animation-duration:22.7s;animation-delay:-18.5s"><circle cx="860.6" cy="271.4" r="7.3" fill="#74d9eb" opacity="0.28" filter="url(#cGlow)"/><circle cx="860.6" cy="271.4" r="3.0" fill="#74d9eb"/><circle cx="860.6" cy="271.4" r="1.3" fill="#ffffff" opacity="0.86"/></g><circle cx="967.8" cy="430.0" r="2.02" fill="#f5b867" class="p-up" style="animation-duration:20.3s;animation-delay:-14.5s"/><g class="p-up" style="animation-duration:18.0s;animation-delay:-9.2s"><circle cx="157.3" cy="486.4" r="8.1" fill="#ff8fa3" opacity="0.28" filter="url(#cGlow)"/><circle cx="157.3" cy="486.4" r="3.4" fill="#ff8fa3"/><circle cx="157.3" cy="486.4" r="1.4" fill="#ffffff" opacity="0.86"/></g><circle cx="946.0" cy="399.0" r="2.4" fill="#9ee8f5" class="p-dn" style="animation-duration:20.1s;animation-delay:-10.0s"/><circle cx="960.7" cy="637.4" r="2.33" fill="#ede8f2" class="p-dn" style="animation-duration:21.1s;animation-delay:-2.9s"/><g class="p-up" style="animation-duration:16.5s;animation-delay:-11.1s"><circle cx="889.6" cy="697.7" r="7.1" fill="#f04d6c" opacity="0.28" filter="url(#cGlow)"/><circle cx="889.6" cy="697.7" r="2.9" fill="#f04d6c"/><circle cx="889.6" cy="697.7" r="1.2" fill="#ffffff" opacity="0.86"/></g><circle cx="77.1" cy="611.3" r="1.66" fill="#74d9eb" class="p-dn" style="animation-duration:24.3s;animation-delay:-22.0s"/><circle cx="946.7" cy="111.5" r="1.85" fill="#f5b867" class="p-up" style="animation-duration:25.5s;animation-delay:-19.2s"/><circle cx="833.4" cy="76.5" r="2.03" fill="#ff8fa3" class="p-up" style="animation-duration:17.5s;animation-delay:-17.4s"/><g class="p-dn" style="animation-duration:23.1s;animation-delay:-0.1s"><circle cx="870.6" cy="78.0" r="6.9" fill="#9ee8f5" opacity="0.28" filter="url(#cGlow)"/><circle cx="870.6" cy="78.0" r="2.9" fill="#9ee8f5"/><circle cx="870.6" cy="78.0" r="1.2" fill="#ffffff" opacity="0.86"/></g><g class="p-dn" style="animation-duration:17.7s;animation-delay:-3.1s"><circle cx="97.8" cy="591.7" r="7.0" fill="#ede8f2" opacity="0.28" filter="url(#cGlow)"/><circle cx="97.8" cy="591.7" r="2.9" fill="#ede8f2"/><circle cx="97.8" cy="591.7" r="1.2" fill="#ffffff" opacity="0.86"/></g><g class="p-up" style="animation-duration:16.8s;animation-delay:-3.1s"><circle cx="821.9" cy="657.0" r="7.2" fill="#f04d6c" opacity="0.28" filter="url(#cGlow)"/><circle cx="821.9" cy="657.0" r="3.0" fill="#f04d6c"/><circle cx="821.9" cy="657.0" r="1.3" fill="#ffffff" opacity="0.86"/></g><g class="p-dn" style="animation-duration:26.6s;animation-delay:-11.1s"><circle cx="130.6" cy="672.2" r="8.1" fill="#74d9eb" opacity="0.28" filter="url(#cGlow)"/><circle cx="130.6" cy="672.2" r="3.4" fill="#74d9eb"/><circle cx="130.6" cy="672.2" r="1.4" fill="#ffffff" opacity="0.86"/></g><circle cx="481.4" cy="135.8" r="2.04" fill="#f5b867" class="p-up" style="animation-duration:16.0s;animation-delay:-4.4s"/><circle cx="347.0" cy="536.8" r="2.15" fill="#ff8fa3" class="p-up" style="animation-duration:21.8s;animation-delay:-12.5s"/><circle cx="576.3" cy="159.1" r="2.25" fill="#9ee8f5" class="p-dn" style="animation-duration:21.6s;animation-delay:-5.7s"/><circle cx="394.9" cy="129.6" r="2.39" fill="#ede8f2" class="p-dn" style="animation-duration:15.3s;animation-delay:-9.5s"/><g class="p-up" style="animation-duration:20.3s;animation-delay:-16.6s"><circle cx="362.6" cy="81.8" r="8.2" fill="#f04d6c" opacity="0.28" filter="url(#cGlow)"/><circle cx="362.6" cy="81.8" r="3.4" fill="#f04d6c"/><circle cx="362.6" cy="81.8" r="1.4" fill="#ffffff" opacity="0.86"/></g><circle cx="648.0" cy="410.5" r="1.73" fill="#74d9eb" class="p-dn" style="animation-duration:26.4s;animation-delay:-8.8s"/><g class="p-up" style="animation-duration:24.1s;animation-delay:-16.5s"><circle cx="292.9" cy="763.7" r="6.5" fill="#f5b867" opacity="0.28" filter="url(#cGlow)"/><circle cx="292.9" cy="763.7" r="2.7" fill="#f5b867"/><circle cx="292.9" cy="763.7" r="1.1" fill="#ffffff" opacity="0.86"/></g><g class="p-up" style="animation-duration:17.0s;animation-delay:-0.0s"><circle cx="559.8" cy="726.1" r="7.1" fill="#ff8fa3" opacity="0.28" filter="url(#cGlow)"/><circle cx="559.8" cy="726.1" r="2.9" fill="#ff8fa3"/><circle cx="559.8" cy="726.1" r="1.2" fill="#ffffff" opacity="0.86"/></g></g>
+</svg>

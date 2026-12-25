@@ -8,22 +8,22 @@
     "primary": "#2662cf",
     "primaryForeground": "#ffffff",
     "codeForeground": "#1d4f9e",
-    "sidebar": "#e9eff9",
-    "card": "#ffffff",
-    "homeGlow": "#7fb2f038",
-    "border": "#a9bee080",
-    "cardBorder": "#9cb4d999",
+    "sidebar": "#e1ecfb",
+    "card": "#ffffffe6",
+    "homeGlow": "#85a6f547",
+    "border": "#8aaee099",
+    "cardBorder": "#8baad8b8",
     "link": "#1e5ec7",
     "success": "#177a58",
     "warning": "#a85d12",
     "error": "#c43456",
-    "sidebarStrong": "#dfe8f6",
-    "cardStrong": "#ffffff",
-    "borderStrong": "#7e9ac7cc",
-    "cardBorderStrong": "#6f8ec2cc"
+    "sidebarStrong": "#d2e3fa",
+    "cardStrong": "#fffffff5",
+    "borderStrong": "#628eccd6",
+    "cardBorderStrong": "#5e86c4d6"
   },
   "syntax": {
-    "comment": "#637294",
+    "comment": "#546487",
     "punctuation": "#4b5a7d",
     "property": "#1d5ea8",
     "deleted": "#c43456",
@@ -44,14 +44,19 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/meteor-sky.webp",
+      "src": "assets/meteor-sky-home.svg",
       "rendering": "auto",
-      "opacity": 0.9
+      "opacity": 1
     },
     "chat": {
-      "src": "assets/meteor-sky.webp",
+      "src": "assets/meteor-sky-chat.webp",
       "rendering": "auto",
-      "opacity": 0.22
+      "opacity": 0.38
+    },
+    "chatColumn": {
+      "src": "assets/meteor-sky-column.svg",
+      "rendering": "auto",
+      "opacity": 1
     }
   }
 }

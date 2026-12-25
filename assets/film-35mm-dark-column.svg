@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="film-feather" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.00%" stop-color="#191816" stop-opacity="0.0000"/>
+      <stop offset="1.80%" stop-color="#191816" stop-opacity="0.0058"/>
+      <stop offset="3.60%" stop-color="#191816" stop-opacity="0.0394"/>
+      <stop offset="5.40%" stop-color="#191816" stop-opacity="0.1109"/>
+      <stop offset="7.20%" stop-color="#191816" stop-opacity="0.2159"/>
+      <stop offset="9.00%" stop-color="#191816" stop-opacity="0.3400"/>
+      <stop offset="10.80%" stop-color="#191816" stop-opacity="0.4641"/>
+      <stop offset="12.60%" stop-color="#191816" stop-opacity="0.5691"/>
+      <stop offset="14.40%" stop-color="#191816" stop-opacity="0.6406"/>
+      <stop offset="16.20%" stop-color="#191816" stop-opacity="0.6742"/>
+      <stop offset="18.00%" stop-color="#191816" stop-opacity="0.6800"/>
+      <stop offset="82.00%" stop-color="#191816" stop-opacity="0.6800"/>
+      <stop offset="83.80%" stop-color="#191816" stop-opacity="0.6742"/>
+      <stop offset="85.60%" stop-color="#191816" stop-opacity="0.6406"/>
+      <stop offset="87.40%" stop-color="#191816" stop-opacity="0.5691"/>
+      <stop offset="89.20%" stop-color="#191816" stop-opacity="0.4641"/>
+      <stop offset="91.00%" stop-color="#191816" stop-opacity="0.3400"/>
+      <stop offset="92.80%" stop-color="#191816" stop-opacity="0.2159"/>
+      <stop offset="94.60%" stop-color="#191816" stop-opacity="0.1109"/>
+      <stop offset="96.40%" stop-color="#191816" stop-opacity="0.0394"/>
+      <stop offset="98.20%" stop-color="#191816" stop-opacity="0.0058"/>
+      <stop offset="100.00%" stop-color="#191816" stop-opacity="0.0000"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1000" height="100" fill="url(#film-feather)"/>
+</svg>

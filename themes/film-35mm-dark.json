@@ -1,0 +1,62 @@
+{
+  "id": "film-35mm-dark",
+  "label": "Film 35mm",
+  "mode": "dark",
+  "seeds": {
+    "background": "#191816",
+    "foreground": "#e4dfd5",
+    "primary": "#85b393",
+    "primaryForeground": "#151412",
+    "codeForeground": "#a3c9ae",
+    "sidebar": "#1f1d1a",
+    "card": "#23211d",
+    "homeGlow": "#c9955c24",
+    "border": "#4a443b99",
+    "cardBorder": "#575045a8",
+    "link": "#90bda0",
+    "success": "#7db88e",
+    "warning": "#d9a462",
+    "error": "#e07b7b",
+    "sidebarStrong": "#26231f",
+    "cardStrong": "#2a2722",
+    "borderStrong": "#6e6558d6",
+    "cardBorderStrong": "#7d7364d6"
+  },
+  "syntax": {
+    "comment": "#8c877c",
+    "punctuation": "#a39d91",
+    "property": "#98bfa5",
+    "deleted": "#e07b7b",
+    "inserted": "#7db88e",
+    "tag": "#d98d73",
+    "constant": "#dbb074",
+    "number": "#e0a96d",
+    "string": "#9cc497",
+    "attrName": "#90bda0",
+    "builtin": "#9bb5cc",
+    "operator": "#d4947a",
+    "variable": "#e4dfd5",
+    "attrValue": "#9cc497",
+    "keyword": "#d68a74",
+    "function": "#8fb5c9",
+    "className": "#dfc086",
+    "regex": "#bfa3cc"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/film-35mm-dark-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/film-35mm-dark-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.68
+    },
+    "chatColumn": {
+      "src": "assets/film-35mm-dark-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

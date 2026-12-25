@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="nbFeather" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.00%" stop-color="#101820" stop-opacity="0.0000"/>
+      <stop offset="1.80%" stop-color="#101820" stop-opacity="0.0086"/>
+      <stop offset="3.60%" stop-color="#101820" stop-opacity="0.0579"/>
+      <stop offset="5.40%" stop-color="#101820" stop-opacity="0.1631"/>
+      <stop offset="7.20%" stop-color="#101820" stop-opacity="0.3174"/>
+      <stop offset="9.00%" stop-color="#101820" stop-opacity="0.5000"/>
+      <stop offset="10.80%" stop-color="#101820" stop-opacity="0.6826"/>
+      <stop offset="12.60%" stop-color="#101820" stop-opacity="0.8369"/>
+      <stop offset="14.40%" stop-color="#101820" stop-opacity="0.9421"/>
+      <stop offset="16.20%" stop-color="#101820" stop-opacity="0.9914"/>
+      <stop offset="18.00%" stop-color="#101820" stop-opacity="1.0000"/>
+      <stop offset="82.00%" stop-color="#101820" stop-opacity="1.0000"/>
+      <stop offset="83.80%" stop-color="#101820" stop-opacity="0.9914"/>
+      <stop offset="85.60%" stop-color="#101820" stop-opacity="0.9421"/>
+      <stop offset="87.40%" stop-color="#101820" stop-opacity="0.8369"/>
+      <stop offset="89.20%" stop-color="#101820" stop-opacity="0.6826"/>
+      <stop offset="91.00%" stop-color="#101820" stop-opacity="0.5000"/>
+      <stop offset="92.80%" stop-color="#101820" stop-opacity="0.3174"/>
+      <stop offset="94.60%" stop-color="#101820" stop-opacity="0.1631"/>
+      <stop offset="96.40%" stop-color="#101820" stop-opacity="0.0579"/>
+      <stop offset="98.20%" stop-color="#101820" stop-opacity="0.0086"/>
+      <stop offset="100.00%" stop-color="#101820" stop-opacity="0.0000"/>
+    </linearGradient>
+    <!-- Strictly zero at x=0% and x=100% AND across reading core [22%..78%] so NO animation can ever hard-clip at column bounds -->
+    <linearGradient id="nbSafeMaskGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#000000"/>
+      <stop offset="2.5%" stop-color="#000000"/>
+      <stop offset="7.5%" stop-color="#ffffff"/>
+      <stop offset="14.0%" stop-color="#ffffff"/>
+      <stop offset="20.5%" stop-color="#000000"/>
+      <stop offset="79.5%" stop-color="#000000"/>
+      <stop offset="86.0%" stop-color="#ffffff"/>
+      <stop offset="92.5%" stop-color="#ffffff"/>
+      <stop offset="97.5%" stop-color="#000000"/>
+      <stop offset="100.0%" stop-color="#000000"/>
+    </linearGradient>
+    <mask id="nbSafeMask">
+      <rect x="0" y="0" width="1000" height="1000" fill="url(#nbSafeMaskGrad)"/>
+    </mask>
+    <radialGradient id="nbHaloL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#dfa158" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#dfa158" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#dfa158" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nbHaloR" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6fb3db" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#dfa158" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#6fb3db" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nbRipple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6fb3db" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffe0b5" stop-opacity="0.80"/>
+      <stop offset="100%" stop-color="#dfa158" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="nbBokeh" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5.0"/>
+    </filter>
+    <filter id="nbSoft" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+    <style>
+      .nb-halo { animation: nbBreath ease-in-out infinite; }
+      .nb-bokeh { animation: nbBokehFloat ease-in-out infinite; }
+      .nb-mote-up { animation: nbMoteUp linear infinite; }
+      .nb-mote-dn { animation: nbMoteDn linear infinite; }
+      .nb-ripple { animation: nbRippleShimmer ease-in-out infinite; }
+      .nb-tw { animation: nbTwinkle ease-in-out infinite; }
+      @keyframes nbBreath {
+        0%, 100% { opacity: 0.036; }
+        50% { opacity: 0.125; }
+      }
+      @keyframes nbBokehFloat {
+        0%, 100% { transform: translate(0px, 12px); opacity: 0.080; }
+        50% { transform: translate(5px, -16px); opacity: 0.175; }
+      }
+      @keyframes nbMoteUp {
+        0% { transform: translate(-3px, 32px); opacity: 0; }
+        18% { opacity: 0.380; }
+        78% { opacity: 0.220; }
+        100% { transform: translate(6px, -44px); opacity: 0; }
+      }
+      @keyframes nbMoteDn {
+        0% { transform: translate(3px, -30px); opacity: 0; }
+        18% { opacity: 0.340; }
+        76% { opacity: 0.200; }
+        100% { transform: translate(-6px, 40px); opacity: 0; }
+      }
+      @keyframes nbRippleShimmer {
+        0%, 100% { transform: translateX(-6px) scaleX(0.86); opacity: 0.09; }
+        50% { transform: translateX(7px) scaleX(1.12); opacity: 0.34; }
+      }
+      @keyframes nbTwinkle {
+        0%, 100% { opacity: 0.16; }
+        42% { opacity: 0.20; }
+        54% { opacity: 0.70; }
+        66% { opacity: 0.20; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .nb-halo, .nb-bokeh, .nb-mote-up, .nb-mote-dn, .nb-ripple, .nb-tw { animation: none !important; }
+        .nb-halo { opacity: 0.080; }
+        .nb-bokeh { opacity: 0.095; }
+        .nb-mote-up, .nb-mote-dn { opacity: 0.160; }
+        .nb-ripple { opacity: 0.16; }
+        .nb-tw { opacity: 0.24; }
+      }
+    </style>
+  </defs>
+
+  <!-- Exact seeds.background (#101820) quintic smootherstep feather: zero ΔE reading column seam -->
+  <rect x="0" y="0" width="1000" height="1000" fill="url(#nbFeather)"/>
+
+  <!-- All ambient margin motion strictly masked to 0 at outer x=0%/100% edges (zero vertical clip line) -->
+  <g mask="url(#nbSafeMask)">
+    <ellipse cx="105" cy="260" rx="68" ry="220" fill="url(#nbHaloL)" class="nb-halo" style="animation-duration:16.5s;animation-delay:-3.6s"/>
+    <ellipse cx="895" cy="680" rx="68" ry="220" fill="url(#nbHaloR)" class="nb-halo" style="animation-duration:20.0s;animation-delay:-11.8s"/>
+
+    <!-- Nested aspect-safe left margin -->
+    <svg x="0" y="0" width="195" height="1000" viewBox="0 0 195 1000" preserveAspectRatio="xMinYMid slice">
+      <g>
+        <circle cx="96" cy="245" r="13" fill="#dfa158" filter="url(#nbBokeh)" class="nb-bokeh" style="animation-duration:29.0s;animation-delay:-5.5s"/>
+        <circle cx="118" cy="675" r="15" fill="#6fb3db" filter="url(#nbBokeh)" class="nb-bokeh" style="animation-duration:35.0s;animation-delay:-18.0s"/>
+        <circle cx="88" cy="212" r="1.8" fill="#ffe4be" class="nb-mote-up" style="animation-duration:24.2s;animation-delay:-18.5s"/>
+        <circle cx="122" cy="396" r="2.0" fill="#dfa158" class="nb-mote-dn" style="animation-duration:29.8s;animation-delay:-11.2s"/>
+        <circle cx="94" cy="598" r="1.7" fill="#d8e7f4" class="nb-mote-dn" style="animation-duration:27.6s;animation-delay:-4.5s"/>
+        <circle cx="120" cy="788" r="2.0" fill="#6fb3db" class="nb-mote-up" style="animation-duration:32.4s;animation-delay:-16.0s"/>
+        <circle cx="84" cy="865" r="1.6" fill="#ffe4be" class="nb-mote-up" style="animation-duration:26.5s;animation-delay:-8.0s"/>
+        <ellipse cx="106" cy="742" rx="26" ry="1.4" fill="url(#nbRipple)" class="nb-ripple" style="animation-duration:13.5s;animation-delay:-2.1s"/>
+        <ellipse cx="118" cy="836" rx="22" ry="1.2" fill="url(#nbRipple)" class="nb-ripple" style="animation-duration:16.2s;animation-delay:-9.4s"/>
+        <g class="nb-tw" style="animation-duration:11.8s;animation-delay:-2.8s">
+          <circle cx="104" cy="352" r="1.8" fill="#ffe4be"/>
+          <circle cx="104" cy="352" r="5.4" fill="#dfa158" opacity="0.28" filter="url(#nbSoft)"/>
+        </g>
+      </g>
+    </svg>
+
+    <!-- Nested aspect-safe right margin -->
+    <svg x="805" y="0" width="195" height="1000" viewBox="0 0 195 1000" preserveAspectRatio="xMaxYMid slice">
+      <g>
+        <circle cx="98" cy="250" r="13" fill="#6fb3db" filter="url(#nbBokeh)" class="nb-bokeh" style="animation-duration:30.5s;animation-delay:-7.2s"/>
+        <circle cx="76" cy="690" r="15" fill="#dfa158" filter="url(#nbBokeh)" class="nb-bokeh" style="animation-duration:34.5s;animation-delay:-16.5s"/>
+        <circle cx="108" cy="184" r="1.6" fill="#dfa158" class="nb-mote-dn" style="animation-duration:32.0s;animation-delay:-20.8s"/>
+        <circle cx="76" cy="316" r="1.9" fill="#6fb3db" class="nb-mote-up" style="animation-duration:25.8s;animation-delay:-6.4s"/>
+        <circle cx="102" cy="518" r="2.0" fill="#d8e7f4" class="nb-mote-dn" style="animation-duration:26.6s;animation-delay:-2.2s"/>
+        <circle cx="74" cy="645" r="1.7" fill="#ffe4be" class="nb-mote-up" style="animation-duration:30.4s;animation-delay:-14.8s"/>
+        <circle cx="110" cy="804" r="1.5" fill="#6fb3db" class="nb-mote-up" style="animation-duration:28.6s;animation-delay:-11.6s"/>
+        <ellipse cx="92" cy="765" rx="28" ry="1.4" fill="url(#nbRipple)" class="nb-ripple" style="animation-duration:14.8s;animation-delay:-6.2s"/>
+        <ellipse cx="78" cy="858" rx="22" ry="1.2" fill="url(#nbRipple)" class="nb-ripple" style="animation-duration:17.4s;animation-delay:-11.0s"/>
+        <g class="nb-tw" style="animation-duration:13.8s;animation-delay:-7.4s">
+          <circle cx="90" cy="426" r="1.8" fill="#ffd2c2"/>
+          <circle cx="90" cy="426" r="5.6" fill="#e27880" opacity="0.30" filter="url(#nbSoft)"/>
+        </g>
+      </g>
+    </svg>
+  </g>
+</svg>

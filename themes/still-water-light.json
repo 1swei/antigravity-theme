@@ -1,0 +1,62 @@
+{
+  "id": "still-water-light",
+  "label": "Still Water",
+  "mode": "light",
+  "seeds": {
+    "background": "#edf2f7",
+    "foreground": "#0b1e2b",
+    "primary": "#375d82",
+    "primaryForeground": "#f7fafc",
+    "codeForeground": "#1d3c54",
+    "sidebar": "#e1eaf2",
+    "card": "#f7fafc",
+    "homeGlow": "#739fd633",
+    "border": "#9ab4cca0",
+    "cardBorder": "#8ea9c4a8",
+    "link": "#2a5d8f",
+    "success": "#1e6955",
+    "warning": "#875b10",
+    "error": "#a8343e",
+    "sidebarStrong": "#d5e3ef",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#6282a1d6",
+    "cardBorderStrong": "#557594d6"
+  },
+  "syntax": {
+    "comment": "#576878",
+    "punctuation": "#495a69",
+    "property": "#1d566b",
+    "deleted": "#a8343e",
+    "inserted": "#1e6955",
+    "tag": "#994333",
+    "constant": "#875b10",
+    "number": "#915815",
+    "string": "#1e664b",
+    "attrName": "#2a5d8f",
+    "builtin": "#44528a",
+    "operator": "#8c4832",
+    "variable": "#0b1e2b",
+    "attrValue": "#1e664b",
+    "keyword": "#8a3958",
+    "function": "#1d4f7a",
+    "className": "#6e521b",
+    "regex": "#684880"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/still-water-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/still-water-light-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.44
+    },
+    "chatColumn": {
+      "src": "assets/still-water-light-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

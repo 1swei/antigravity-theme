@@ -1,0 +1,62 @@
+{
+  "id": "ningbo-skyline-light",
+  "label": "Ningbo Skyline",
+  "mode": "light",
+  "seeds": {
+    "background": "#eef2f6",
+    "foreground": "#1c232b",
+    "primary": "#1b5c85",
+    "primaryForeground": "#f5f9fc",
+    "codeForeground": "#1d6166",
+    "sidebar": "#e2e8ee",
+    "card": "#f7f9fb",
+    "homeGlow": "#4e8eb530",
+    "border": "#a8b5c299",
+    "cardBorder": "#9eacb9a8",
+    "link": "#1a5d8a",
+    "success": "#1f6b53",
+    "warning": "#8f5914",
+    "error": "#a6323a",
+    "sidebarStrong": "#d6dfe7",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#7a8c9ed6",
+    "cardBorderStrong": "#718394d6"
+  },
+  "syntax": {
+    "comment": "#576573",
+    "punctuation": "#4a5766",
+    "property": "#1d6166",
+    "deleted": "#a6323a",
+    "inserted": "#1f6b53",
+    "tag": "#99432d",
+    "constant": "#8f5914",
+    "number": "#945716",
+    "string": "#1f664b",
+    "attrName": "#1a5d8a",
+    "builtin": "#44528a",
+    "operator": "#8f472d",
+    "variable": "#1c232b",
+    "attrValue": "#1f664b",
+    "keyword": "#993842",
+    "function": "#1b5782",
+    "className": "#7a521b",
+    "regex": "#684880"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/ningbo-skyline-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/ningbo-skyline-light-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.45
+    },
+    "chatColumn": {
+      "src": "assets/ningbo-skyline-light-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

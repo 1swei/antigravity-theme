@@ -1,14 +1,14 @@
 {
   "name": "custom-themes",
   "displayName": "Custom Theme Studio",
-  "description": "Personal Antigravity UI theme collection (expandable up to 32 themes): Cyberpunk Orbital (dark) and Meteor Sky (light).",
-  "version": "1.1.0",
+  "description": "Personal Antigravity UI theme studio (expandable up to 32 themes): Meteor Sky (1:1 paired Light & Midnight Dark with sheer-gauze chat & translucent cards), Ningbo Skyline (paired Eastern New Town & Sanjiangkou), Still Water (paired Star Lake & Still Water bay), Film 35mm (paired eye-care Light & Dark), and Cyberpunk Orbital (dark).",
+  "version": "1.9.0",
   "logo": "assets/logo.svg",
   "homepage": "https://github.com/1swei/antigravity-theme",
   "repository": "https://github.com/1swei/antigravity-theme",
   "suggestedPrompts": [
     "Use /theme to add a new custom theme to Custom Theme Studio",
-    "Adjust the chat wallpaper opacity for Cyberpunk Orbital or Meteor Sky",
-    "Tune code syntax contrast in one of my installed themes"
+    "Tune the sheer-gauze chat veil, translucent cards, or opacity for Meteor Sky, Ningbo Skyline, Still Water, or Film 35mm",
+    "Adjust code syntax or sidebar contrast in one of my installed themes"
   ]
 }

@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <!-- Exact seeds.background (#0f1526) 21-step quintic smootherstep semi-translucent gauze veil (22% feather, peak 0.6800) -->
+    <linearGradient id="msdFeather" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.00%" stop-color="#0f1526" stop-opacity="0.0000"/>
+      <stop offset="2.20%" stop-color="#0f1526" stop-opacity="0.0058"/>
+      <stop offset="4.40%" stop-color="#0f1526" stop-opacity="0.0394"/>
+      <stop offset="6.60%" stop-color="#0f1526" stop-opacity="0.1109"/>
+      <stop offset="8.80%" stop-color="#0f1526" stop-opacity="0.2159"/>
+      <stop offset="11.00%" stop-color="#0f1526" stop-opacity="0.3400"/>
+      <stop offset="13.20%" stop-color="#0f1526" stop-opacity="0.4641"/>
+      <stop offset="15.40%" stop-color="#0f1526" stop-opacity="0.5691"/>
+      <stop offset="17.60%" stop-color="#0f1526" stop-opacity="0.6406"/>
+      <stop offset="19.80%" stop-color="#0f1526" stop-opacity="0.6742"/>
+      <stop offset="22.00%" stop-color="#0f1526" stop-opacity="0.6800"/>
+      <stop offset="78.00%" stop-color="#0f1526" stop-opacity="0.6800"/>
+      <stop offset="80.20%" stop-color="#0f1526" stop-opacity="0.6742"/>
+      <stop offset="82.40%" stop-color="#0f1526" stop-opacity="0.6406"/>
+      <stop offset="84.60%" stop-color="#0f1526" stop-opacity="0.5691"/>
+      <stop offset="86.80%" stop-color="#0f1526" stop-opacity="0.4641"/>
+      <stop offset="89.00%" stop-color="#0f1526" stop-opacity="0.3400"/>
+      <stop offset="91.20%" stop-color="#0f1526" stop-opacity="0.2159"/>
+      <stop offset="93.40%" stop-color="#0f1526" stop-opacity="0.1109"/>
+      <stop offset="95.60%" stop-color="#0f1526" stop-opacity="0.0394"/>
+      <stop offset="97.80%" stop-color="#0f1526" stop-opacity="0.0058"/>
+      <stop offset="100.00%" stop-color="#0f1526" stop-opacity="0.0000"/>
+    </linearGradient>
+    <!-- Strictly zero at outer edges [0..2.5%, 97.5..100%] and reading core [22.0..78.0%] -->
+    <linearGradient id="msdSafeMaskGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#000000"/>
+      <stop offset="2.5%" stop-color="#000000"/>
+      <stop offset="7.5%" stop-color="#ffffff"/>
+      <stop offset="15.0%" stop-color="#ffffff"/>
+      <stop offset="22.0%" stop-color="#000000"/>
+      <stop offset="78.0%" stop-color="#000000"/>
+      <stop offset="85.0%" stop-color="#ffffff"/>
+      <stop offset="92.5%" stop-color="#ffffff"/>
+      <stop offset="97.5%" stop-color="#000000"/>
+      <stop offset="100.0%" stop-color="#000000"/>
+    </linearGradient>
+    <mask id="msdSafeMask">
+      <rect x="0" y="0" width="1000" height="1000" fill="url(#msdSafeMaskGrad)"/>
+    </mask>
+    <filter id="msdGlow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="1.8"/>
+    </filter>
+    <linearGradient id="msdMetBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6ea4ff" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#93c2ff" stop-opacity="0.54"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="msdMetRose" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b47be8" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#f285b0" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#fff0f7" stop-opacity="0.90"/>
+    </linearGradient>
+    <linearGradient id="msdMetViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6ea4ff" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#c7a3ff" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#eef2ff" stop-opacity="0.88"/>
+    </linearGradient>
+    <style>
+      .msd-mote { animation: msdMoteDrift linear infinite; }
+      .msd-glint { animation: msdGlintPulse ease-in-out infinite; }
+      .msd-shot { animation: msdMeteorGlide cubic-bezier(0.2, 0.72, 0.28, 1) infinite; opacity: 0; }
+      @keyframes msdMoteDrift {
+        0% { transform: translate(-10px, -14px); opacity: 0; }
+        20% { opacity: 0.48; }
+        78% { opacity: 0.30; }
+        100% { transform: translate(12px, 18px); opacity: 0; }
+      }
+      @keyframes msdGlintPulse {
+        0%, 100% { opacity: 0.16; }
+        50% { opacity: 0.72; }
+      }
+      @keyframes msdMeteorGlide {
+        0% { transform: translateX(-34px); opacity: 0; }
+        5% { opacity: 0.86; }
+        20% { transform: translateX(132px); opacity: 0; }
+        100% { transform: translateX(132px); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .msd-mote, .msd-glint, .msd-shot { animation: none !important; }
+        .msd-mote { opacity: 0.24; }
+        .msd-glint { opacity: 0.38; }
+        .msd-shot { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Semi-translucent dark indigo sheer gauze veil pinned to reading column -->
+  <rect x="0" y="0" width="1000" height="1000" fill="url(#msdFeather)"/>
+
+  <!-- Signature Meteor Sky margin accents: strictly aspect-safe & masked from edges and reading core -->
+  <g mask="url(#msdSafeMask)">
+    <!-- Left margin -->
+    <svg x="0" y="0" width="195" height="1000" viewBox="0 0 195 1000" preserveAspectRatio="xMinYMid slice">
+      <g>
+        <path d="M98.0 112.4L99.4 118.2L105.2 119.6L99.4 121.0L98.0 126.8L96.6 121.0L90.8 119.6L96.6 118.2Z" fill="#93c2ff" class="msd-glint" style="animation-duration:6.4s;animation-delay:-0.9s"/>
+        <path d="M122.0 342.8L123.2 347.6L128.0 348.8L123.2 350.0L122.0 354.8L120.8 350.0L116.0 348.8L120.8 347.6Z" fill="#c7a3ff" class="msd-glint" style="animation-duration:7.6s;animation-delay:-3.4s"/>
+        <path d="M94.0 746.6L95.3 751.8L100.5 753.1L95.3 754.4L94.0 759.6L92.7 754.4L87.5 753.1L92.7 751.8Z" fill="#f285b0" class="msd-glint" style="animation-duration:7.2s;animation-delay:-2.1s"/>
+        <g transform="translate(52 192) rotate(30.0)">
+          <g class="msd-shot" style="animation-duration:14.0s;animation-delay:-2.8s">
+            <line x1="0" y1="0" x2="68" y2="0" stroke="url(#msdMetBlue)" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="68" cy="0" r="3.0" fill="#6ea4ff" opacity="0.42" filter="url(#msdGlow)"/>
+            <circle cx="68" cy="0" r="1.4" fill="#ffffff" opacity="0.96"/>
+          </g>
+        </g>
+        <g transform="translate(56 544) rotate(29.5)">
+          <g class="msd-shot" style="animation-duration:21.5s;animation-delay:-13.2s">
+            <line x1="0" y1="0" x2="60" y2="0" stroke="url(#msdMetViolet)" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="60" cy="0" r="2.7" fill="#c7a3ff" opacity="0.38" filter="url(#msdGlow)"/>
+            <circle cx="60" cy="0" r="1.25" fill="#ffffff" opacity="0.94"/>
+          </g>
+        </g>
+        <circle cx="86" cy="268" r="1.5" fill="#93c2ff" class="msd-mote" style="animation-duration:18.5s;animation-delay:-4.1s"/>
+        <circle cx="116" cy="422" r="1.6" fill="#f285b0" class="msd-mote" style="animation-duration:21.8s;animation-delay:-11.4s"/>
+        <circle cx="92" cy="626" r="1.4" fill="#c7a3ff" class="msd-mote" style="animation-duration:24.2s;animation-delay:-16.8s"/>
+        <circle cx="118" cy="844" r="1.6" fill="#e8eefc" class="msd-mote" style="animation-duration:20.4s;animation-delay:-7.3s"/>
+      </g>
+    </svg>
+
+    <!-- Right margin -->
+    <svg x="805" y="0" width="195" height="1000" viewBox="0 0 195 1000" preserveAspectRatio="xMaxYMid slice">
+      <g>
+        <path d="M96.0 96.2L97.5 102.2L103.5 103.7L97.5 105.2L96.0 111.2L94.5 105.2L88.5 103.7L94.5 102.2Z" fill="#f285b0" class="msd-glint" style="animation-duration:6.1s;animation-delay:-2.5s"/>
+        <path d="M74.0 304.8L75.3 310.0L80.5 311.3L75.3 312.6L74.0 317.8L72.7 312.6L67.5 311.3L72.7 310.0Z" fill="#93c2ff" class="msd-glint" style="animation-duration:7.0s;animation-delay:-1.2s"/>
+        <path d="M104.0 784.4L105.4 789.8L110.8 791.2L105.4 792.6L104.0 798.0L102.6 792.6L97.2 791.2L102.6 789.8Z" fill="#e8eefc" class="msd-glint" style="animation-duration:6.8s;animation-delay:-4.1s"/>
+        <g transform="translate(56 438) rotate(30.5)">
+          <g class="msd-shot" style="animation-duration:18.5s;animation-delay:-8.6s">
+            <line x1="0" y1="0" x2="64" y2="0" stroke="url(#msdMetRose)" stroke-width="1.7" stroke-linecap="round"/>
+            <circle cx="64" cy="0" r="2.9" fill="#f285b0" opacity="0.40" filter="url(#msdGlow)"/>
+            <circle cx="64" cy="0" r="1.35" fill="#ffffff" opacity="0.95"/>
+          </g>
+        </g>
+        <circle cx="106" cy="214" r="1.6" fill="#93c2ff" class="msd-mote" style="animation-duration:19.2s;animation-delay:-5.7s"/>
+        <circle cx="78" cy="588" r="1.5" fill="#e8eefc" class="msd-mote" style="animation-duration:22.6s;animation-delay:-14.2s"/>
+        <circle cx="108" cy="696" r="1.7" fill="#c7a3ff" class="msd-mote" style="animation-duration:20.8s;animation-delay:-9.5s"/>
+        <circle cx="82" cy="868" r="1.4" fill="#f285b0" class="msd-mote" style="animation-duration:23.4s;animation-delay:-18.0s"/>
+      </g>
+    </svg>
+  </g>
+</svg>

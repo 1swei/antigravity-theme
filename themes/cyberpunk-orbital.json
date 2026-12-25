@@ -8,19 +8,19 @@
     "primary": "#f04d6c",
     "primaryForeground": "#0b070e",
     "codeForeground": "#74d9eb",
-    "sidebar": "#110d18",
-    "card": "#171120",
-    "homeGlow": "#f04d6c26",
-    "border": "#32243f88",
-    "cardBorder": "#482e4799",
+    "sidebar": "#160f24",
+    "card": "#191226",
+    "homeGlow": "#f04d6c2b",
+    "border": "#4d316399",
+    "cardBorder": "#633759b0",
     "link": "#6ed4e6",
     "success": "#57d6a5",
     "warning": "#f5b867",
     "error": "#ff6b7a",
-    "sidebarStrong": "#140f1c",
-    "cardStrong": "#1d1528",
-    "borderStrong": "#4b355ecc",
-    "cardBorderStrong": "#6f4668cc"
+    "sidebarStrong": "#1c132e",
+    "cardStrong": "#211733",
+    "borderStrong": "#73427ecc",
+    "cardBorderStrong": "#8c4c76d6"
   },
   "syntax": {
     "comment": "#8f7fa0",
@@ -44,14 +44,19 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/cyberpunk-orbital.webp",
+      "src": "assets/cyberpunk-orbital-home.svg",
       "rendering": "auto",
-      "opacity": 0.9
+      "opacity": 0.92
     },
     "chat": {
       "src": "assets/cyberpunk-orbital.webp",
       "rendering": "auto",
       "opacity": 0.3
+    },
+    "chatColumn": {
+      "src": "assets/cyberpunk-orbital-column.svg",
+      "rendering": "auto",
+      "opacity": 0.92
     }
   }
 }
