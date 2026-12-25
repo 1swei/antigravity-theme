@@ -51,7 +51,7 @@
     "chat": {
       "src": "assets/meteor-sky-chat.webp",
       "rendering": "auto",
-      "opacity": 0.38
+      "opacity": 0.20
     },
     "chatColumn": {
       "src": "assets/meteor-sky-column.svg",
