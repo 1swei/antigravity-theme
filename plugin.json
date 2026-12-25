@@ -2,7 +2,7 @@
   "name": "custom-themes",
   "displayName": "Custom Theme Studio",
   "description": "Personal Antigravity UI theme studio (expandable up to 32 themes): Meteor Sky (1:1 paired Light & Midnight Dark with sheer-gauze chat & translucent cards), Ningbo Skyline (paired Eastern New Town & Sanjiangkou), Still Water (paired Star Lake & Still Water bay), Film 35mm (paired eye-care Light & Dark), and Cyberpunk Orbital (dark).",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "logo": "assets/logo.svg",
   "homepage": "https://github.com/1swei/antigravity-theme",
   "repository": "https://github.com/1swei/antigravity-theme",
